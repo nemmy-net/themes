@@ -1,0 +1,3 @@
+# moon theme
+Well, I don't know what to say, but this is the theme I created in two days. Feel free to modify it to make it more comfortable for you! By the way, it's a dark theme, but you can change the variables. I probably forgot to change some backgrounds with the variables...
+I use “childs” because some things don't have classes, so you might have fun trying to figure out what each thing is,,,
